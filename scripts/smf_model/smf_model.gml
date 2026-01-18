@@ -15,6 +15,7 @@ function smf_model() constructor
 	animMap = ds_map_create();
 	animations = [];
 	sampleStrips = [];
+    costumes = ds_map_create();
 	
 	/// @func destroy(deleteTextures)
 	static destroy = function(deleteTextures = true) 
@@ -25,6 +26,9 @@ function smf_model() constructor
 	
 		//Destroy rig
 		rig.destroy();
+        
+        //Destroy costumes
+        ds_map_destroy(costumes);
 	
 		//Destroy animations
 		ds_map_destroy(animMap);

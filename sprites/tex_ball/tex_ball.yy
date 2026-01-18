@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"tex_ball",
   "bboxMode":0,
   "bbox_bottom":63,
@@ -12,9 +12,9 @@
   "edgeFiltering":false,
   "For3D":true,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"7d31563d-3c2a-4244-9b32-7b18fb136fec","name":"7d31563d-3c2a-4244-9b32-7b18fb136fec","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"6f624774-9769-47d2-b835-6e08c5b723c1","name":"6f624774-9769-47d2-b835-6e08c5b723c1","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"00774dbf-46f3-4d90-b04d-830421402715","name":"00774dbf-46f3-4d90-b04d-830421402715","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"7d31563d-3c2a-4244-9b32-7b18fb136fec","name":"7d31563d-3c2a-4244-9b32-7b18fb136fec","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"6f624774-9769-47d2-b835-6e08c5b723c1","name":"6f624774-9769-47d2-b835-6e08c5b723c1","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"00774dbf-46f3-4d90-b04d-830421402715","name":"00774dbf-46f3-4d90-b04d-830421402715","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,

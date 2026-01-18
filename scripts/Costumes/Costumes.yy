@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Costumes",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Costumes",
+  "parent":{
+    "name":"Barts_Costumes_Test_Stuff",
+    "path":"folders/SMF/Barts_Costumes_Test_Stuff.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

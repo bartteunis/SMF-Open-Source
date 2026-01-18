@@ -71,7 +71,10 @@ function autosave_save(argument0) {
 			//Then save textures
 			for (var i = 0; i < texNum; i ++)
 			{
-				sprite_save(texPack[i], 0, path + string(texPack[i]) + ".png");
+                var _tex = texPack[i];
+                if (_tex == -1) { continue; }
+                
+				sprite_save(_tex, 0, path + string(_tex) + ".png");
 			}
 			break;
 		

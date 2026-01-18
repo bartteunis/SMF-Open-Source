@@ -3,8 +3,8 @@
   "%Name":"sh_line",
   "name":"sh_line",
   "parent":{
-    "name":"SMF Model Tool",
-    "path":"folders/SMF Model Tool.yy",
+    "name":"SMF",
+    "path":"SMF.yyp",
   },
   "resourceType":"GMShader",
   "resourceVersion":"2.0",

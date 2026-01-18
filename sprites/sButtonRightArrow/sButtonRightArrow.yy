@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sButtonRightArrow",
   "bboxMode":0,
   "bbox_bottom":15,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"ec17a21d-f3da-4116-bb89-1e2eac02dd0f","name":"ec17a21d-f3da-4116-bb89-1e2eac02dd0f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"ec17a21d-f3da-4116-bb89-1e2eac02dd0f","name":"ec17a21d-f3da-4116-bb89-1e2eac02dd0f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,

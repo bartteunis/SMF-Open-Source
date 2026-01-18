@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"texDisco",
   "bboxMode":0,
   "bbox_bottom":255,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":true,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"4a46f2b2-52d9-45a6-85ee-b7f3f03b17ec","name":"4a46f2b2-52d9-45a6-85ee-b7f3f03b17ec","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"4a46f2b2-52d9-45a6-85ee-b7f3f03b17ec","name":"4a46f2b2-52d9-45a6-85ee-b7f3f03b17ec","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,

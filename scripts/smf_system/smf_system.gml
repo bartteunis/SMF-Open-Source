@@ -74,7 +74,7 @@ function smf_model_load_from_buffer(loadBuff, path = "", targetModel = new smf_m
 	}
 	buffer_seek(loadBuff, buffer_seek_start, 0);
 	var headerText = buffer_read(loadBuff, buffer_string);
-	if (headerText != "SMF_v12_by_Snidr_and_Bart")
+	if (headerText != "SMF_v13_by_Snidr_and_Bart")
 	{
 		var model = smf_model_load_v11_from_buffer(loadBuff, path, targetModel);
 		if (is_struct(model))
@@ -88,6 +88,7 @@ function smf_model_load_from_buffer(loadBuff, path = "", targetModel = new smf_m
 	//Load buffer positions
 	var texPos = buffer_read(loadBuff, buffer_u32);
 	var modPos = buffer_read(loadBuff, buffer_u32);
+    var cosPos = buffer_read(loadBuff, buffer_u32);
 	var rigPos = buffer_read(loadBuff, buffer_u32);
 	var aniPos = buffer_read(loadBuff, buffer_u32);
 
@@ -161,6 +162,20 @@ function smf_model_load_from_buffer(loadBuff, path = "", targetModel = new smf_m
 		model.vis[m] = buffer_read(loadBuff, buffer_u8);
 	}
 	ds_map_destroy(texMap);
+    
+    ////////////////////////////////////////////////////////////////////////////////////////////////////////////
+	//Load costumes
+    buffer_seek(loadBuff, buffer_seek_start, cosPos);
+    var costumeNum = buffer_read(loadBuff, buffer_u8);
+    for(var i = 0;i < costumeNum;i++) {
+        var costumeName = buffer_read(loadBuff, buffer_string);
+        var indicesNum = buffer_read(loadBuff, buffer_u8);
+        model.costumes[? costumeName] = [];
+        repeat(indicesNum) {
+            array_push(model.costumes[? costumeName], buffer_read(loadBuff, buffer_u8));
+        }
+    }
+    var costume_default = buffer_read(loadBuff, buffer_string);
 	
 	////////////////////////////////////////////////////////////////////////////////////////////////////////////
 	//Load rig
@@ -261,6 +276,10 @@ function smf_model_load_from_buffer(loadBuff, path = "", targetModel = new smf_m
 			}
 		}
 	}
+    
+    if (!is_undefined(costume_default)) {
+        set_costume(model, costume_default);
+    }
 
 	smf_debug_message("Successfully loaded SMF model " + string(path) + ", containing " + string(modelNum) + " models and " + string(texNum) + " textures");
 	return model;
@@ -321,7 +340,7 @@ function smf_model_save(model, path, incTex)
 	////////////////////////////////////////////////////////////////////
 	//Create buffer and write header
 	var saveBuff = buffer_create(100, buffer_grow, 1);
-	buffer_write(saveBuff, buffer_string, "SMF_v12_by_Snidr_and_Bart");
+	buffer_write(saveBuff, buffer_string, "SMF_v13_by_Snidr_and_Bart");
 	var texHeader = buffer_tell(saveBuff);	buffer_write(saveBuff, buffer_u32, 0); //Buffer position of the textures
 	var modHeader = buffer_tell(saveBuff);	buffer_write(saveBuff, buffer_u32, 0); //Buffer position of the models
 	var rigHeader = buffer_tell(saveBuff);	buffer_write(saveBuff, buffer_u32, 0); //Buffer position of the rig
@@ -409,6 +428,12 @@ function smf_model_save(model, path, incTex)
 		//Write whether or not this model is visible
 		buffer_write(saveBuff, buffer_u8, vis[m]);
 	}
+    
+    ////////////////////////////////////////////////////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////////////////////////////////////
+	//Write costumes
+    
+    // TODO
 
 	////////////////////////////////////////////////////////////////////////////////////////////////////////////
 	////////////////////////////////////////////////////////////////////////////////////////////////////////////

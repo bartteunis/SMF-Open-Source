@@ -160,6 +160,18 @@ function modeleditor_press_buttons() {
 				if is_struct(smf)
 				{
 					model.rig = smf.rig;
+                    
+                    // Properly copy over costume data
+                    var _key = ds_map_find_first(smf.costumes);
+                    while(!is_undefined(_key)) {
+                        var _costume_indices = smf.costumes[? _key];
+                        var _len = array_length(_costume_indices);
+                        model.costumes[? _key] = array_create(_len);
+                        array_copy(model.costumes[?_key], 0, _costume_indices, 0, _len);
+                        
+                        _key = ds_map_find_next(smf.costumes, _key);
+                    }
+                    
 					var _texArray = smf.texPack;
 					var _mBuffArray = smf.mBuff;
 					var _vBuffArray = smf.vBuff;
