@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"texWhite",
   "bboxMode":0,
   "bbox_bottom":63,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":true,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"0c28c08e-feb2-4f5c-9e59-8bcf82f91208","name":"0c28c08e-feb2-4f5c-9e59-8bcf82f91208","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"0c28c08e-feb2-4f5c-9e59-8bcf82f91208","name":"0c28c08e-feb2-4f5c-9e59-8bcf82f91208","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,

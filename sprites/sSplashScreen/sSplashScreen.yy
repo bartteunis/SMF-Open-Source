@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sSplashScreen",
   "bboxMode":0,
   "bbox_bottom":409,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"f9e149e3-fc03-4856-9a50-b6a19c351658","name":"f9e149e3-fc03-4856-9a50-b6a19c351658","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f9e149e3-fc03-4856-9a50-b6a19c351658","name":"f9e149e3-fc03-4856-9a50-b6a19c351658","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,

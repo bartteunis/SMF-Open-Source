@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sDimensions",
   "bboxMode":0,
   "bbox_bottom":63,
@@ -12,9 +12,9 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"85ff4ee3-fc32-43dd-8efa-201c52866ee8","name":"85ff4ee3-fc32-43dd-8efa-201c52866ee8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"818698c4-e262-438b-8e03-3454ed509db3","name":"818698c4-e262-438b-8e03-3454ed509db3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"d84ee912-d846-4e4d-a15a-a65ab37cd47c","name":"d84ee912-d846-4e4d-a15a-a65ab37cd47c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"85ff4ee3-fc32-43dd-8efa-201c52866ee8","name":"85ff4ee3-fc32-43dd-8efa-201c52866ee8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"818698c4-e262-438b-8e03-3454ed509db3","name":"818698c4-e262-438b-8e03-3454ed509db3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"d84ee912-d846-4e4d-a15a-a65ab37cd47c","name":"d84ee912-d846-4e4d-a15a-a65ab37cd47c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,

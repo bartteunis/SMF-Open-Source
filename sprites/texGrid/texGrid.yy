@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"texGrid",
   "bboxMode":0,
   "bbox_bottom":63,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":true,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"f121fc70-2838-4acb-bcfe-dfd1380c4ecf","name":"f121fc70-2838-4acb-bcfe-dfd1380c4ecf","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f121fc70-2838-4acb-bcfe-dfd1380c4ecf","name":"f121fc70-2838-4acb-bcfe-dfd1380c4ecf","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,

@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sButtonIncrement",
   "bboxMode":0,
   "bbox_bottom":16,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"2ebb77a9-3f95-4e52-893f-c4a3aa29355f","name":"2ebb77a9-3f95-4e52-893f-c4a3aa29355f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"2ebb77a9-3f95-4e52-893f-c4a3aa29355f","name":"2ebb77a9-3f95-4e52-893f-c4a3aa29355f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,

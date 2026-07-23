@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sSidewaysSelect",
   "bboxMode":0,
   "bbox_bottom":16,
@@ -12,8 +12,8 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"0019b867-569a-4065-a072-6861d19272bb","name":"0019b867-569a-4065-a072-6861d19272bb","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"fa563d92-a392-4d12-a5b6-8905802da8ad","name":"fa563d92-a392-4d12-a5b6-8905802da8ad","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"0019b867-569a-4065-a072-6861d19272bb","name":"0019b867-569a-4065-a072-6861d19272bb","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"fa563d92-a392-4d12-a5b6-8905802da8ad","name":"fa563d92-a392-4d12-a5b6-8905802da8ad","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,

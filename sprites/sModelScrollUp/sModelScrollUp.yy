@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sModelScrollUp",
   "bboxMode":0,
   "bbox_bottom":16,
@@ -12,8 +12,8 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"b973db10-a5ea-41bc-8208-24e5860bdedc","name":"b973db10-a5ea-41bc-8208-24e5860bdedc","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"cb1523e7-b5f0-49f4-a0f0-c506260573f5","name":"cb1523e7-b5f0-49f4-a0f0-c506260573f5","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"b973db10-a5ea-41bc-8208-24e5860bdedc","name":"b973db10-a5ea-41bc-8208-24e5860bdedc","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"cb1523e7-b5f0-49f4-a0f0-c506260573f5","name":"cb1523e7-b5f0-49f4-a0f0-c506260573f5","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,

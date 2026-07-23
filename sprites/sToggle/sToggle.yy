@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sToggle",
   "bboxMode":0,
   "bbox_bottom":16,
@@ -12,8 +12,8 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"8cd6341b-6e66-49c8-99af-e751a2e6fe5d","name":"8cd6341b-6e66-49c8-99af-e751a2e6fe5d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"f45ca9e0-26f5-4b79-887f-e58adb641153","name":"f45ca9e0-26f5-4b79-887f-e58adb641153","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"8cd6341b-6e66-49c8-99af-e751a2e6fe5d","name":"8cd6341b-6e66-49c8-99af-e751a2e6fe5d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f45ca9e0-26f5-4b79-887f-e58adb641153","name":"f45ca9e0-26f5-4b79-887f-e58adb641153","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,

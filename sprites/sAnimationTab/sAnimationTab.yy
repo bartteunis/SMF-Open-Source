@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sAnimationTab",
   "bboxMode":0,
   "bbox_bottom":23,
@@ -12,8 +12,8 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"99f863a7-9b47-4505-a20f-8566386e6ea3","name":"99f863a7-9b47-4505-a20f-8566386e6ea3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"b85ec099-8bdf-4992-bc3c-0db648070a22","name":"b85ec099-8bdf-4992-bc3c-0db648070a22","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"99f863a7-9b47-4505-a20f-8566386e6ea3","name":"99f863a7-9b47-4505-a20f-8566386e6ea3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"b85ec099-8bdf-4992-bc3c-0db648070a22","name":"b85ec099-8bdf-4992-bc3c-0db648070a22","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,

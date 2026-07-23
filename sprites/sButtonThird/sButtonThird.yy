@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sButtonThird",
   "bboxMode":0,
   "bbox_bottom":16,
@@ -12,8 +12,8 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"eab683f9-698b-45cd-9ffd-c09ecc8a0aad","name":"eab683f9-698b-45cd-9ffd-c09ecc8a0aad","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"182c884d-b8b0-49cc-86d1-141ce44b3952","name":"182c884d-b8b0-49cc-86d1-141ce44b3952","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"eab683f9-698b-45cd-9ffd-c09ecc8a0aad","name":"eab683f9-698b-45cd-9ffd-c09ecc8a0aad","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"182c884d-b8b0-49cc-86d1-141ce44b3952","name":"182c884d-b8b0-49cc-86d1-141ce44b3952","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,

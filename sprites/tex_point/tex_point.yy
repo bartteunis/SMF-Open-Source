@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"tex_point",
   "bboxMode":0,
   "bbox_bottom":63,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":true,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"30fd3c5b-d7d8-4fb5-95be-574f38dc2d58","name":"30fd3c5b-d7d8-4fb5-95be-574f38dc2d58","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"30fd3c5b-d7d8-4fb5-95be-574f38dc2d58","name":"30fd3c5b-d7d8-4fb5-95be-574f38dc2d58","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
