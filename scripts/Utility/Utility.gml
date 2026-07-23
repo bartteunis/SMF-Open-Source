@@ -566,7 +566,6 @@ function smf_model_load_v11_from_buffer(loadBuff, path = "", targetModel = new s
 	}
 	buffer_seek(loadBuff, buffer_seek_start, 0);
 	var headerText = buffer_read(loadBuff, buffer_string);
-	
 	if (headerText != "SMF_v11_by_Snidr_and_Bart")
 	{
 		var model = smf_model_load_v10_from_buffer(loadBuff, path, targetModel);
@@ -651,7 +650,7 @@ function smf_model_load_v11_from_buffer(loadBuff, path = "", targetModel = new s
 		var matName = buffer_read(loadBuff, buffer_string);
 		var texName = buffer_read(loadBuff, buffer_string);
 		var texInd = texMap[? texName];
-		model.texPack[m] = texInd ?? -1;
+		model.texPack[m] = is_undefined(texInd) ? -1 : texInd;
 		model.vis[m] = buffer_read(loadBuff, buffer_u8);
 	}
 	ds_map_destroy(texMap);
@@ -676,6 +675,7 @@ function smf_model_load_v11_from_buffer(loadBuff, path = "", targetModel = new s
 			node[@ eAnimNode.WorldDQ] = Q;
 			node[@ eAnimNode.Parent] = buffer_read(loadBuff, buffer_u32);
 			node[@ eAnimNode.IsBone] = buffer_read(loadBuff, buffer_u8);
+			node[@ eAnimNode.Locked] = buffer_read(loadBuff, buffer_u8);
 			
 			//Load primary axis, which is used for IK. If no primary axis is stored, SMF will do an educated guess when needed.
 			var px = buffer_read(loadBuff, buffer_f32);
@@ -712,13 +712,6 @@ function smf_model_load_v11_from_buffer(loadBuff, path = "", targetModel = new s
 		anim.update_playspeed();
 		model.animMap[? animName] = a;
 		model.animations[a] = anim;
-		
-		//Read locked bones for this animation
-		var lockedBonesNum = buffer_read(loadBuff, buffer_u16);
-		for (var i = 0; i < lockedBonesNum; i ++)
-		{
-			anim.lockedBonesList[| i] = buffer_read(loadBuff, buffer_u16);
-		}
 		
 		var frameNum = buffer_read(loadBuff, buffer_u32);
 		for (var f = 0; f < frameNum; f ++)
