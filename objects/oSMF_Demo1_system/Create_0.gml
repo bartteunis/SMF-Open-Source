@@ -27,3 +27,5 @@ global.modDragon = smf_model_load_async("SMF/Dragon.smf");
 mainInst = new smf_instance(global.modDragon);
 mainInst.play("Flying", .02, 1, true);
 mainInst.fast_sampling(true);
+
+modelScale = 4;
